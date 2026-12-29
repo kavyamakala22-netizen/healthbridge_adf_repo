@@ -1,0 +1,16 @@
+{
+	"name": "adf-healthbridge-km",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastasia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "fc26d1c5-56be-4a78-abaf-c8d878a3e570",
+		"tenantId": "377383c2-3be0-4e01-b2c8-8526d5e58adb"
+	}
+}
